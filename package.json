@@ -1,0 +1,19 @@
+{
+  "name": "recircuit",
+  "version": "1.0.0",
+  "description": "ReCircuit: A MERN-Based E-Waste Collection and Recycling Optimization Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "stop": "lsof -ti:5173 -ti:5001 -sTCP:LISTEN | xargs kill -TERM 2>/dev/null || true"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

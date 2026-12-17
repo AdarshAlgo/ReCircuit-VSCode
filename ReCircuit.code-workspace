@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "name": "ReCircuit (Root)",
+      "path": "."
+    },
+    {
+      "name": "Frontend (client)",
+      "path": "./client"
+    },
+    {
+      "name": "Backend (server)",
+      "path": "./server"
+    }
+  ],
+  "settings": {
+    "terminal.integrated.cwd": "${workspaceFolder}"
+  }
+}
